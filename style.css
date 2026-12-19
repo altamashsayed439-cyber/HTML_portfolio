@@ -1,0 +1,323 @@
+
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f9fc;
+  color: #222;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* =========================
+   HEADER & NAVIGATION
+========================= */
+
+header {
+  background: #172033;
+  color: white;
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #ff864d;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  font-size: 15px;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ff864d;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+  min-height: 75vh;
+  padding: 100px 8%;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, #172033, #293c60);
+  color: white;
+}
+
+.hero-content {
+  max-width: 750px;
+}
+
+.hero h1 {
+  font-size: clamp(35px, 6vw, 58px);
+  margin-bottom: 15px;
+}
+
+.hero h1 span {
+  color: #ff864d;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 25px;
+  color: #e0e6f0;
+}
+
+.button {
+  display: inline-block;
+  background: #ff864d;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 7px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: #e76831;
+  transform: translateY(-3px);
+}
+
+/* =========================
+   GENERAL SECTIONS
+========================= */
+
+section {
+  padding: 75px 8%;
+  scroll-margin-top: 85px;
+}
+
+.section-title {
+  font-size: 32px;
+  margin-bottom: 15px;
+  color: #172033;
+}
+
+.section-description {
+  color: #606b7d;
+  margin-bottom: 30px;
+  max-width: 750px;
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about {
+  background: white;
+}
+
+/* =========================
+   SKILLS SECTION
+========================= */
+
+.skills {
+  background: #eef1f7;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  list-style: none;
+}
+
+.skills-list li {
+  background: #172033;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 7px;
+  transition: 0.3s;
+}
+
+.skills-list li:hover {
+  background: #ff864d;
+  transform: translateY(-4px);
+}
+
+/* =========================
+   PROJECTS SECTION
+========================= */
+
+.projects {
+  background: white;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 24px;
+}
+
+.project-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+  transition: transform 0.3s, box-shadow 0.3s;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.project-number {
+  color: #ed6a35;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.project-card h3 {
+  color: #172033;
+  margin-bottom: 12px;
+}
+
+.project-card p {
+  color: #606b7d;
+  margin-bottom: 20px;
+  flex-grow: 1;
+}
+
+.project-link {
+  display: inline-block;
+  background: #ff864d;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 6px;
+  text-align: center;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.project-link:hover {
+  background: #e76831;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact {
+  background: #eef1f7;
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.contact-links a {
+  color: #e76831;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.contact-links a:hover {
+  color: #172033;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+  background: #172033;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+footer a {
+  color: #ff864d;
+}
+
+footer a:hover {
+  color: white;
+}
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 600px) {
+
+  header {
+    flex-direction: column;
+    padding: 15px 5%;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 14px;
+  }
+
+  nav a {
+    font-size: 14px;
+  }
+
+  .hero {
+    min-height: 65vh;
+    padding: 70px 6%;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  section {
+    padding: 55px 6%;
+  }
+
+  .section-title {
+    font-size: 27px;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card {
+    padding: 22px;
+  }
+}
